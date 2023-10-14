@@ -1,0 +1,20 @@
+## Setting up webscraper
+
+Download latest pertinent gecko driver for mozilla firefox and place in TEPEAK directory
+
+https://github.com/mozilla/geckodriver/releases
+
+Download pretinent NCBI SDK binary and place in TEPEAK directory 
+
+https://github.com/ncbi/sra-tools/wiki/01.-Downloading-SRA-Toolkit
+
+
+`tar -vxzf sratoolkit.3.0.7-mac64.tar.gz`
+
+`export PATH=$PATH:$PWD/sratoolkit.3.0.7-mac64/bin`   
+
+Validate by running which `fastq-dump`
+
+Run  `mkdir prefetch_tmp` then `vdb-config -i` 
+
+Navigate to Cache tab, check enable local file-caching, and set location of user-repository to `TEPEAK/prefetch_tmp`
