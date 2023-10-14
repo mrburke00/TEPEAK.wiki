@@ -18,3 +18,5 @@ Validate by running which `fastq-dump`
 Run  `mkdir prefetch_tmp` then `vdb-config -i` 
 
 Navigate to Cache tab, check enable local file-caching, and set location of user-repository to `TEPEAK/prefetch_tmp`
+
+Save and Exit
