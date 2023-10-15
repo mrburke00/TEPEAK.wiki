@@ -17,6 +17,12 @@ Validate by running which `fastq-dump`
 
 Run  `mkdir prefetch_tmp` then `vdb-config -i` 
 
+Navigate to Cache tab, check enable local file-caching, and set location of user-repository to `TEPEAK/prefetch_tmp`
+
+Save and Exit
+
+Run  `fastq-dump --stdout -X 2 SRR390728` to verify correct installation. This should take less then one minute to execute
+
 ## Installing Picard
 
 `git clone https://github.com/broadinstitute/picard.git`
@@ -29,8 +35,4 @@ Run  `mkdir prefetch_tmp` then `vdb-config -i`
 
 If you run into java version issues navigate to installing Java JDK wiki page.
 
-Navigate to Cache tab, check enable local file-caching, and set location of user-repository to `TEPEAK/prefetch_tmp`
 
-Save and Exit
-
-Run  `fastq-dump --stdout -X 2 SRR390728` to verify correct installation. This should take less then one minute to execute
