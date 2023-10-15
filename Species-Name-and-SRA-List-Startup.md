@@ -4,6 +4,8 @@ Download latest pertinent gecko driver for mozilla firefox and place in TEPEAK d
 
 https://github.com/mozilla/geckodriver/releases
 
+## Installing NCBI SDK
+
 Download pretinent NCBI SDK binary and place in TEPEAK directory 
 
 https://github.com/ncbi/sra-tools/wiki/01.-Downloading-SRA-Toolkit
