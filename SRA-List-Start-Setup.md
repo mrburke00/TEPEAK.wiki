@@ -23,6 +23,8 @@ Save and Exit
 
 Run  `fastq-dump --stdout -X 2 SRR390728` to verify correct installation. This should take less then one minute to execute
 
+
+
 ## Installing Picard
 
 `git clone https://github.com/broadinstitute/picard.git`
