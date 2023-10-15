@@ -17,6 +17,18 @@ Validate by running which `fastq-dump`
 
 Run  `mkdir prefetch_tmp` then `vdb-config -i` 
 
+## Installing Picard
+
+`git clone https://github.com/broadinstitute/picard.git`
+
+`cd picard/`
+
+`./gradlew shadowJar`
+
+`java -jar build/libs/picard.jar`
+
+If you run into java version issues navigate to installing Java JDK wiki page.
+
 Navigate to Cache tab, check enable local file-caching, and set location of user-repository to `TEPEAK/prefetch_tmp`
 
 Save and Exit
