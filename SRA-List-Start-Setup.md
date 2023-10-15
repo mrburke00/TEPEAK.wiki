@@ -1,4 +1,4 @@
-## Setting up webscraper
+## Installing webscraper
 
 Download latest pertinent gecko driver for mozilla firefox and place in TEPEAK directory
 
