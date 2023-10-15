@@ -3,7 +3,7 @@ This example is for Mac.
 
 1.    Check Current Version:
 
-    First, verify the current version of the JDK installed on your Mac.
+First, verify the current version of the JDK installed on your Mac.
 
 `java -version`
 
