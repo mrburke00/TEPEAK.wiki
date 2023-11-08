@@ -2,19 +2,13 @@
 
 Download the appropriate NCBI SDK binary from https://github.com/ncbi/sra-tools/wiki/01.-Downloading-SRA-Toolkit and place in TEPEAK directory.
 
-Unarchive the file by running `tar -vxzf <name of downloaded file>.tar.gz`
-
-Remove the archive file by running `rm <name of downloaded file>.tar.gz`
-
-Run `export PATH=$PATH:$PWD/<sratoolkit foldername>/bin` to access the sratoolkit commands. 
-
-Validate by running `which fastq-dump`. This should print out the entire path to the `fastq-dump` command.
-
-Run  `mkdir prefetch_tmp` then `vdb-config -i` 
-
-Navigate to Cache tab, check enable local file-caching, and set location of user-repository to `TEPEAK/prefetch_tmp`
-
-Save and Exit.
+1. Unarchive the file by running `tar -vxzf <name of downloaded file>.tar.gz`
+2. Remove the archive file by running `rm <name of downloaded file>.tar.gz`
+3. Run `export PATH=$PATH:$PWD/<sratoolkit foldername>/bin` to access the sratoolkit commands. 
+4. Validate by running `which fastq-dump`. This should print out the entire path to the `fastq-dump` command.
+5. Run  `mkdir prefetch_tmp` then `vdb-config -i` 
+6. Navigate to Cache tab, check enable local file-caching, and set location of user-repository to `TEPEAK/prefetch_tmp`
+7. Save and Exit.
 
 Run  `fastq-dump --stdout -X 2 SRR390728` to verify correct installation. This should take less than one minute to execute and should produce
 ```
