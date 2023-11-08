@@ -42,7 +42,7 @@ Clone the Picard repo inside the TEPEAK directory.
 
 `java -jar build/libs/picard.jar`
 
-If you run into java version issues navigate to installing Java JDK wiki page.
+If you run into Java version issues navigate to installing Java JDK wiki page.
 
 
 ## Installing Java JDK
