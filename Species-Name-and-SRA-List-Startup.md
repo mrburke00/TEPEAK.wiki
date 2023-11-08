@@ -4,9 +4,9 @@ Download the appropriate NCBI SDK binary from https://github.com/ncbi/sra-tools/
 
 Unarchive the file by running `tar -vxzf <name of downloaded file>.tar.gz`.
 
-`export PATH=$PATH:$PWD/<sratoolkit foldername>/bin`   
+Run `export PATH=$PATH:$PWD/<sratoolkit foldername>/bin` to point the `$PATH` environment variable to the sratoolkit executable (!!)
 
-Validate by running which `fastq-dump`
+Validate by running `which fastq-dump`.
 
 Run  `mkdir prefetch_tmp` then `vdb-config -i` 
 
@@ -14,11 +14,11 @@ Navigate to Cache tab, check enable local file-caching, and set location of user
 
 Save and Exit
 
-Run  `fastq-dump --stdout -X 2 SRR390728` to verify correct installation. This should take less than one minute to execute
-
+Run  `fastq-dump --stdout -X 2 SRR390728` to verify correct installation. This should take less than one minute to execute.
 
 
 ## Installing Picard
+Clone the Picard repo inside the TEPEAK directory. 
 
 `git clone https://github.com/broadinstitute/picard.git`
 
