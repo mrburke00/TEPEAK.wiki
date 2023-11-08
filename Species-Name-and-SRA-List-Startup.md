@@ -4,6 +4,8 @@ Download the appropriate NCBI SDK binary from https://github.com/ncbi/sra-tools/
 
 Unarchive the file by running `tar -vxzf <name of downloaded file>.tar.gz`.
 
+Remove the archive file by running `rm <name of downloaded file>.tar.gz`. 
+
 Run `export PATH=$PATH:$PWD/<sratoolkit foldername>/bin` to point the `$PATH` environment variable to the sratoolkit executable (!!)
 
 Validate by running `which fastq-dump`.
