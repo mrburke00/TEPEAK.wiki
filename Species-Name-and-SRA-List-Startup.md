@@ -2,13 +2,13 @@
 
 Download the appropriate NCBI SDK binary from https://github.com/ncbi/sra-tools/wiki/01.-Downloading-SRA-Toolkit and place in TEPEAK directory.
 
-Unarchive the file by running `tar -vxzf <name of downloaded file>.tar.gz`.
+Unarchive the file by running `tar -vxzf <name of downloaded file>.tar.gz`
 
-Remove the archive file by running `rm <name of downloaded file>.tar.gz`. 
+Remove the archive file by running `rm <name of downloaded file>.tar.gz`
 
-Run `export PATH=$PATH:$PWD/<sratoolkit foldername>/bin` to point the `$PATH` environment variable to the sratoolkit executable (!!)
+Run `export PATH=$PATH:$PWD/<sratoolkit foldername>/bin` to access the sratoolkit commands. 
 
-Validate by running `which fastq-dump`.
+Validate by running `which fastq-dump`. This should print out the entire path to the `fastq-dump` command.
 
 Run  `mkdir prefetch_tmp` then `vdb-config -i` 
 
@@ -16,7 +16,19 @@ Navigate to Cache tab, check enable local file-caching, and set location of user
 
 Save and Exit
 
-Run  `fastq-dump --stdout -X 2 SRR390728` to verify correct installation. This should take less than one minute to execute.
+Run  `fastq-dump --stdout -X 2 SRR390728` to verify correct installation. This should take less than one minute to execute and should produce
+```
+Read 2 spots for SRR390728
+Written 2 spots for SRR390728
+@SRR390728.1 1 length=72
+CATTCTTCACGTAGTTCTCGAGCCTTGGTTTTCAGCGATGGAGAATGACTTTGACAAGCTGAGAGAAGNTNC
++SRR390728.1 1 length=72
+;;;;;;;;;;;;;;;;;;;;;;;;;;;9;;665142;;;;;;;;;;;;;;;;;;;;;;;;;;;;;96&&&&(
+@SRR390728.2 2 length=72
+AAGTAGGTCTCGTCTGTGTTTTCTACGAGCTTGTGTTCCAGCTGACCCACTCCCTGGGTGGGGGGACTGGGT
++SRR390728.2 2 length=72
+;;;;;;;;;;;;;;;;;4;;;;3;393.1+4&&5&&;;;;;;;;;;;;;;;;;;;;;<9;<;;;;;464262
+```
 
 
 ## Installing Picard
