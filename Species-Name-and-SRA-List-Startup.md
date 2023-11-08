@@ -2,7 +2,7 @@
 
 Download the appropriate NCBI SDK binary from https://github.com/ncbi/sra-tools/wiki/01.-Downloading-SRA-Toolkit and place in TEPEAK directory .
 
-`tar -vxzf <name of downloaded file>.tar.gz`
+Unarchive the file by running `tar -vxzf <name of downloaded file>.tar.gz`.
 
 `export PATH=$PATH:$PWD/<sratoolkit foldername>/bin`   
 
@@ -14,7 +14,7 @@ Navigate to Cache tab, check enable local file-caching, and set location of user
 
 Save and Exit
 
-Run  `fastq-dump --stdout -X 2 SRR390728` to verify correct installation. This should take less then one minute to execute
+Run  `fastq-dump --stdout -X 2 SRR390728` to verify correct installation. This should take less than one minute to execute
 
 
 
