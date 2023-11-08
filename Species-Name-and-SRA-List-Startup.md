@@ -1,6 +1,6 @@
 ## Installing NCBI SDK
 
-Download the appropriate NCBI SDK binary from https://github.com/ncbi/sra-tools/wiki/01.-Downloading-SRA-Toolkit and place in TEPEAK directory .
+Download the appropriate NCBI SDK binary from https://github.com/ncbi/sra-tools/wiki/01.-Downloading-SRA-Toolkit and place in TEPEAK directory.
 
 Unarchive the file by running `tar -vxzf <name of downloaded file>.tar.gz`.
 
