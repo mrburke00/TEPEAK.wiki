@@ -1,13 +1,10 @@
 ## Installing NCBI SDK
 
-Download pretinent NCBI SDK binary and place in TEPEAK directory 
-
-https://github.com/ncbi/sra-tools/wiki/01.-Downloading-SRA-Toolkit
-
+Download the appropriate NCBI SDK binary from https://github.com/ncbi/sra-tools/wiki/01.-Downloading-SRA-Toolkit and place in TEPEAK directory 
 
 `tar -vxzf sratoolkit.3.0.7-mac64.tar.gz`
 
-`export PATH=$PATH:$PWD/sratoolkit.3.0.7-mac64/bin`   
+`export PATH=$PATH:$PWD/<sratoolkit foldername>/bin`   
 
 Validate by running which `fastq-dump`
 
