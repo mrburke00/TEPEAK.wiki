@@ -26,18 +26,15 @@ AAGTAGGTCTCGTCTGTGTTTTCTACGAGCTTGTGTTCCAGCTGACCCACTCCCTGGGTGGGGGGACTGGGT
 
 
 ## Installing Picard
-Clone the Picard repo inside the TEPEAK directory. 
-
-`git clone https://github.com/broadinstitute/picard.git`
-
-`cd picard/`
-
-`./gradlew shadowJar`
-
-`java -jar build/libs/picard.jar`
+Run the following commands inside the TEPEAK directory:
+```bash
+$ git clone https://github.com/broadinstitute/picard.git
+$ cd picard/
+$ ./gradlew shadowJar
+$ java -jar build/libs/picard.jar
+```
 
 If you run into Java version issues navigate to installing Java JDK wiki page.
-
 
 ## Installing Java JDK
 
@@ -65,6 +62,7 @@ Locate download '.dmg' or '.pkg' download and double click. Follow on screen ins
 
 
 If you are getting mismatch java version errors when running picard try updating your java path to match that of `JAVA_HOME`
-
-`echo 'export PATH=$JAVA_HOME/bin:$PATH' >> ~/.bash_profile`
-`source ~/.bash_profile`
+```bash
+$ echo 'export PATH=$JAVA_HOME/bin:$PATH' >> ~/.bash_profile
+$ source ~/.bash_profile
+```
