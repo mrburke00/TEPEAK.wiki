@@ -23,7 +23,8 @@ AAGTAGGTCTCGTCTGTGTTTTCTACGAGCTTGTGTTCCAGCTGACCCACTCCCTGGGTGGGGGGACTGGGT
 +SRR390728.2 2 length=72
 ;;;;;;;;;;;;;;;;;4;;;;3;393.1+4&&5&&;;;;;;;;;;;;;;;;;;;;;<9;<;;;;;464262
 ```
-
+## Installing Smoove
+Install Smoove from https://github.com/brentp/smoove?tab=readme-ov-file. You can use singularity instead of docker to install Smoove onto a remote machine. After installation, make sure the `smoove_latest.sif` file is placed inside the TEPEAK directory. 
 
 ## Installing Picard
 Run the following commands inside the TEPEAK directory:
@@ -34,34 +35,16 @@ $ ./gradlew shadowJar
 $ java -jar build/libs/picard.jar
 ```
 
-If you run into Java version issues navigate to installing Java JDK wiki page.
+If you run into Java version issues, go to installing Java JDK.
 
 ## Installing Java JDK
+Picard requires Java 17 and up to work properly. You can verify the current version of the JDK installed on your system by running `java -version`.
 
-This example is for Mac. 
+If you need to install a newer version of java, go to https://www.oracle.com/java/technologies/downloads/ and follow the onscreen instructions. 
 
-1.    Check Current Version:
+After installing the appropriate version of Java, we recommend updating the `JAVA_HOME` environment variable. Do this by running <br>`export JAVA_HOME=$(/usr/libexec/java_home)`
 
-First, verify the current version of the JDK installed on your Mac.
-
-`java -version`
-
-2. Download JDK
-
-https://www.oracle.com/java/technologies/downloads/#jdk17-mac
-
-Locate download '.dmg' or '.pkg' download and double click. Follow on screen instructions
-
-3. Verify installation
-
-`java -version`
-
-4. (Optional, but recommended) Update `JAVA_HOME`
-
-`export JAVA_HOME=$(/usr/libexec/java_home)`
-
-
-If you are getting mismatch java version errors when running picard try updating your java path to match that of `JAVA_HOME`
+If you are getting mismatch Java version errors when running Picard try updating your Java path to match that of `JAVA_HOME`
 ```bash
 $ echo 'export PATH=$JAVA_HOME/bin:$PATH' >> ~/.bash_profile
 $ source ~/.bash_profile
