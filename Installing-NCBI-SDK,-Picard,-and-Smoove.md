@@ -49,3 +49,5 @@ If you are getting mismatch Java version errors when running Picard try updating
 $ echo 'export PATH=$JAVA_HOME/bin:$PATH' >> ~/.bash_profile
 $ source ~/.bash_profile
 ```
+
+In some rare cases, Java installations do not have the appropriate `tzdb.dat` file installed. If you encounter this error, install the appropriate time zone data file from https://www.oracle.com/java/technologies/tzdata-versions.html and move the file into `jdk-xx.x.x/lib/`.
