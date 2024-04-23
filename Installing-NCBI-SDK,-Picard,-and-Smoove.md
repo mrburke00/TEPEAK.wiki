@@ -38,7 +38,7 @@ $ java -jar build/libs/picard.jar
 If you run into Java version issues, go to installing Java JDK.
 
 ## Installing Java JDK
-Picard requires Java 17 and up to work properly. You can verify the current version of the JDK installed on your system by running `java -version`. At the time of writing Picard doesn't work with Java 22. 
+Picard requires Java 17 and up to work properly. You can verify the current version of the JDK installed on your system by running `java -version`. At the time of writing, Picard doesn't work with Java 22. 
 
 If you need to install a newer version of java, go to https://www.oracle.com/java/technologies/downloads/ and follow the onscreen instructions. 
 
