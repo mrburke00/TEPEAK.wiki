@@ -42,7 +42,7 @@ Picard requires Java 17 and up to work properly. You can verify the current vers
 
 If you need to install a newer version of java, go to https://www.oracle.com/java/technologies/downloads/ and follow the onscreen instructions. 
 
-After installing the appropriate version of Java, we recommend updating the `JAVA_HOME` environment variable. Do this by running <br>`export JAVA_HOME=$(/usr/libexec/java_home)`
+After installing the appropriate version of Java, we recommend updating the `JAVA_HOME` environment variable. Do this by running <br>`export JAVA_HOME=$(/path/to/installed/jdk)`
 
 If you are getting mismatch Java version errors when running Picard try updating your Java path to match that of `JAVA_HOME`
 ```bash
